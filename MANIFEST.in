@@ -1,0 +1,10 @@
+include LICENSE README.md CITATION.cff .zenodo.json SOURCE_PROVENANCE.json
+recursive-include tests *.py
+recursive-include tests/data *.json
+recursive-include examples *.py
+recursive-include benchmarks *.json *.csv
+include .github/workflows/ci.yml
+
+recursive-include examples *.h5ad *.ipynb
+recursive-include evidence *.txt
+recursive-include docs *.svg

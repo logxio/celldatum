@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "celldatum"
+version = "0.2.0"
+description = "Deterministic count realization and archive validation for single-cell perturbation models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Yan Su", email = "hi@yansu.me"}]
+dependencies = ["numpy>=1.24", "scipy>=1.11"]
+keywords = ["single-cell", "perturb-seq", "count-realization", "calibration"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+
+# The core has no PyTorch/JAX dependency. TabPFN brings optional PyTorch.
+[project.optional-dependencies]
+anndata = ["anndata>=0.10"]
+basis = ["lightgbm>=4"]
+tabpfn = ["tabpfn>=2"]
+dev = ["pytest>=7", "build>=1", "twine>=6", "cffconvert>=2"]
+
+[project.urls]
+Homepage = "https://github.com/logxio/celldatum"
+Repository = "https://github.com/logxio/celldatum"
+Issues = "https://github.com/logxio/celldatum/issues"
+Documentation = "https://github.com/logxio/celldatum#readme"
+Changelog = "https://github.com/logxio/celldatum/releases"
+
+[project.scripts]
+celldatum = "celldatum.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+celldatum = ["_core/provenance.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

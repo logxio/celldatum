@@ -1,0 +1,310 @@
+{
+  "dcdot_copula": {
+    "schema": "celldatum.audit.v1",
+    "status": "PASS",
+    "metrics": {
+      "rows": 6037,
+      "row_l1_max": 0,
+      "col_l1_max": 0,
+      "null_identity_rows": 6037,
+      "null_self_fpr_max": 0.0,
+      "null_independent_fpr_max": 0.0,
+      "mean_energy_distance": 0.5543706856462959,
+      "mean_wasserstein": 0.14747784505708894
+    },
+    "checks": {
+      "integer_row_conservation": true,
+      "integer_column_conservation": true,
+      "observed_null_self_gene_call_rate": true,
+      "observed_null_independent_gene_call_rate": true
+    },
+    "annotations": [],
+    "protocol": {
+      "scope": "Checks recorded in historical CSV; evaluated counts are not rerun",
+      "source": "tableA_operator_benchmark_5datasets.csv",
+      "source_sha256": "dfffef4a4fb0b0917ed754e9a94c684b3d26ec8aa2a9ff1dbea19174a76dac8c",
+      "row_definition": "Operator, perturbation target and seed; null measurements repeat across targets",
+      "gene_call_rate_threshold": 0.05
+    }
+  },
+  "dcdot_rank": {
+    "schema": "celldatum.audit.v1",
+    "status": "PASS",
+    "metrics": {
+      "rows": 6037,
+      "row_l1_max": 0,
+      "col_l1_max": 0,
+      "null_identity_rows": 0,
+      "null_self_fpr_max": 0.0,
+      "null_independent_fpr_max": 0.0,
+      "mean_energy_distance": 11.805801197619354,
+      "mean_wasserstein": 2.049323647344099
+    },
+    "checks": {
+      "integer_row_conservation": true,
+      "integer_column_conservation": true,
+      "observed_null_self_gene_call_rate": true,
+      "observed_null_independent_gene_call_rate": true
+    },
+    "annotations": [],
+    "protocol": {
+      "scope": "Checks recorded in historical CSV; evaluated counts are not rerun",
+      "source": "tableA_operator_benchmark_5datasets.csv",
+      "source_sha256": "dfffef4a4fb0b0917ed754e9a94c684b3d26ec8aa2a9ff1dbea19174a76dac8c",
+      "row_definition": "Operator, perturbation target and seed; null measurements repeat across targets",
+      "gene_call_rate_threshold": 0.05
+    }
+  },
+  "dirichlet_multinomial": {
+    "schema": "celldatum.audit.v1",
+    "status": "REVIEW",
+    "metrics": {
+      "rows": 18111,
+      "row_l1_max": 0,
+      "col_l1_max": 23620,
+      "null_identity_rows": 0,
+      "null_self_fpr_max": 0.1015625,
+      "null_independent_fpr_max": 0.1796875,
+      "mean_energy_distance": 2.2128012133991306,
+      "mean_wasserstein": 0.20388232664501338
+    },
+    "checks": {
+      "integer_row_conservation": true,
+      "integer_column_conservation": false,
+      "observed_null_self_gene_call_rate": false,
+      "observed_null_independent_gene_call_rate": false
+    },
+    "annotations": [],
+    "protocol": {
+      "scope": "Checks recorded in historical CSV; evaluated counts are not rerun",
+      "source": "tableA_operator_benchmark_5datasets.csv",
+      "source_sha256": "dfffef4a4fb0b0917ed754e9a94c684b3d26ec8aa2a9ff1dbea19174a76dac8c",
+      "row_definition": "Operator, perturbation target and seed; null measurements repeat across targets",
+      "gene_call_rate_threshold": 0.05
+    }
+  },
+  "gaussian_copula_nb_style": {
+    "schema": "celldatum.audit.v1",
+    "status": "REVIEW",
+    "metrics": {
+      "rows": 18111,
+      "row_l1_max": 369397,
+      "col_l1_max": 106299,
+      "null_identity_rows": 0,
+      "null_self_fpr_max": 0.0703125,
+      "null_independent_fpr_max": 0.3515625,
+      "mean_energy_distance": 1.0719921956275373,
+      "mean_wasserstein": 0.19238918300289307
+    },
+    "checks": {
+      "integer_row_conservation": false,
+      "integer_column_conservation": false,
+      "observed_null_self_gene_call_rate": false,
+      "observed_null_independent_gene_call_rate": false
+    },
+    "annotations": [],
+    "protocol": {
+      "scope": "Checks recorded in historical CSV; evaluated counts are not rerun",
+      "source": "tableA_operator_benchmark_5datasets.csv",
+      "source_sha256": "dfffef4a4fb0b0917ed754e9a94c684b3d26ec8aa2a9ff1dbea19174a76dac8c",
+      "row_definition": "Operator, perturbation target and seed; null measurements repeat across targets",
+      "gene_call_rate_threshold": 0.05
+    }
+  },
+  "multinomial": {
+    "schema": "celldatum.audit.v1",
+    "status": "REVIEW",
+    "metrics": {
+      "rows": 18111,
+      "row_l1_max": 0,
+      "col_l1_max": 15678,
+      "null_identity_rows": 0,
+      "null_self_fpr_max": 0.1640625,
+      "null_independent_fpr_max": 0.296875,
+      "mean_energy_distance": 3.522659292367271,
+      "mean_wasserstein": 0.2619744330071459
+    },
+    "checks": {
+      "integer_row_conservation": true,
+      "integer_column_conservation": false,
+      "observed_null_self_gene_call_rate": false,
+      "observed_null_independent_gene_call_rate": false
+    },
+    "annotations": [],
+    "protocol": {
+      "scope": "Checks recorded in historical CSV; evaluated counts are not rerun",
+      "source": "tableA_operator_benchmark_5datasets.csv",
+      "source_sha256": "dfffef4a4fb0b0917ed754e9a94c684b3d26ec8aa2a9ff1dbea19174a76dac8c",
+      "row_definition": "Operator, perturbation target and seed; null measurements repeat across targets",
+      "gene_call_rate_threshold": 0.05
+    }
+  },
+  "nb": {
+    "schema": "celldatum.audit.v1",
+    "status": "REVIEW",
+    "metrics": {
+      "rows": 18111,
+      "row_l1_max": 432916,
+      "col_l1_max": 90688,
+      "null_identity_rows": 0,
+      "null_self_fpr_max": 0.0625,
+      "null_independent_fpr_max": 0.2109375,
+      "mean_energy_distance": 1.1614665701328262,
+      "mean_wasserstein": 0.18634019657038647
+    },
+    "checks": {
+      "integer_row_conservation": false,
+      "integer_column_conservation": false,
+      "observed_null_self_gene_call_rate": false,
+      "observed_null_independent_gene_call_rate": false
+    },
+    "annotations": [],
+    "protocol": {
+      "scope": "Checks recorded in historical CSV; evaluated counts are not rerun",
+      "source": "tableA_operator_benchmark_5datasets.csv",
+      "source_sha256": "dfffef4a4fb0b0917ed754e9a94c684b3d26ec8aa2a9ff1dbea19174a76dac8c",
+      "row_definition": "Operator, perturbation target and seed; null measurements repeat across targets",
+      "gene_call_rate_threshold": 0.05
+    }
+  },
+  "nb_dcdot": {
+    "schema": "celldatum.audit.v1",
+    "status": "PASS",
+    "metrics": {
+      "rows": 6037,
+      "row_l1_max": 0,
+      "col_l1_max": 0,
+      "null_identity_rows": 6037,
+      "null_self_fpr_max": 0.0,
+      "null_independent_fpr_max": 0.0,
+      "mean_energy_distance": 0.5487343979292023,
+      "mean_wasserstein": 0.14528340349434515
+    },
+    "checks": {
+      "integer_row_conservation": true,
+      "integer_column_conservation": true,
+      "observed_null_self_gene_call_rate": true,
+      "observed_null_independent_gene_call_rate": true
+    },
+    "annotations": [],
+    "protocol": {
+      "scope": "Checks recorded in historical CSV; evaluated counts are not rerun",
+      "source": "tableA_operator_benchmark_5datasets.csv",
+      "source_sha256": "dfffef4a4fb0b0917ed754e9a94c684b3d26ec8aa2a9ff1dbea19174a76dac8c",
+      "row_definition": "Operator, perturbation target and seed; null measurements repeat across targets",
+      "gene_call_rate_threshold": 0.05
+    }
+  },
+  "nb_dcdot_v2": {
+    "schema": "celldatum.audit.v1",
+    "status": "PASS",
+    "metrics": {
+      "rows": 6037,
+      "row_l1_max": 0,
+      "col_l1_max": 0,
+      "null_identity_rows": 6037,
+      "null_self_fpr_max": 0.0,
+      "null_independent_fpr_max": 0.0,
+      "mean_energy_distance": 0.5463185123937054,
+      "mean_wasserstein": 0.14517180028334525
+    },
+    "checks": {
+      "integer_row_conservation": true,
+      "integer_column_conservation": true,
+      "observed_null_self_gene_call_rate": true,
+      "observed_null_independent_gene_call_rate": true
+    },
+    "annotations": [],
+    "protocol": {
+      "scope": "Checks recorded in historical CSV; evaluated counts are not rerun",
+      "source": "tableA_operator_benchmark_5datasets.csv",
+      "source_sha256": "dfffef4a4fb0b0917ed754e9a94c684b3d26ec8aa2a9ff1dbea19174a76dac8c",
+      "row_definition": "Operator, perturbation target and seed; null measurements repeat across targets",
+      "gene_call_rate_threshold": 0.05
+    }
+  },
+  "poisson": {
+    "schema": "celldatum.audit.v1",
+    "status": "REVIEW",
+    "metrics": {
+      "rows": 18111,
+      "row_l1_max": 23180,
+      "col_l1_max": 16679,
+      "null_identity_rows": 0,
+      "null_self_fpr_max": 0.171875,
+      "null_independent_fpr_max": 0.2578125,
+      "mean_energy_distance": 3.5248583671976275,
+      "mean_wasserstein": 0.26187152674054864
+    },
+    "checks": {
+      "integer_row_conservation": false,
+      "integer_column_conservation": false,
+      "observed_null_self_gene_call_rate": false,
+      "observed_null_independent_gene_call_rate": false
+    },
+    "annotations": [],
+    "protocol": {
+      "scope": "Checks recorded in historical CSV; evaluated counts are not rerun",
+      "source": "tableA_operator_benchmark_5datasets.csv",
+      "source_sha256": "dfffef4a4fb0b0917ed754e9a94c684b3d26ec8aa2a9ff1dbea19174a76dac8c",
+      "row_definition": "Operator, perturbation target and seed; null measurements repeat across targets",
+      "gene_call_rate_threshold": 0.05
+    }
+  },
+  "sinkhorn_integer": {
+    "schema": "celldatum.audit.v1",
+    "status": "PASS",
+    "metrics": {
+      "rows": 6037,
+      "row_l1_max": 0,
+      "col_l1_max": 0,
+      "null_identity_rows": 0,
+      "null_self_fpr_max": 0.015625,
+      "null_independent_fpr_max": 0.0234375,
+      "mean_energy_distance": 1.472942366623359,
+      "mean_wasserstein": 0.1788911645581511
+    },
+    "checks": {
+      "integer_row_conservation": true,
+      "integer_column_conservation": true,
+      "observed_null_self_gene_call_rate": true,
+      "observed_null_independent_gene_call_rate": true
+    },
+    "annotations": [],
+    "protocol": {
+      "scope": "Checks recorded in historical CSV; evaluated counts are not rerun",
+      "source": "tableA_operator_benchmark_5datasets.csv",
+      "source_sha256": "dfffef4a4fb0b0917ed754e9a94c684b3d26ec8aa2a9ff1dbea19174a76dac8c",
+      "row_definition": "Operator, perturbation target and seed; null measurements repeat across targets",
+      "gene_call_rate_threshold": 0.05
+    }
+  },
+  "zinb_style": {
+    "schema": "celldatum.audit.v1",
+    "status": "REVIEW",
+    "metrics": {
+      "rows": 18111,
+      "row_l1_max": 435104,
+      "col_l1_max": 89376,
+      "null_identity_rows": 0,
+      "null_self_fpr_max": 0.0390625,
+      "null_independent_fpr_max": 0.125,
+      "mean_energy_distance": 0.7217222641492108,
+      "mean_wasserstein": 0.17224505497751688
+    },
+    "checks": {
+      "integer_row_conservation": false,
+      "integer_column_conservation": false,
+      "observed_null_self_gene_call_rate": true,
+      "observed_null_independent_gene_call_rate": false
+    },
+    "annotations": [],
+    "protocol": {
+      "scope": "Checks recorded in historical CSV; evaluated counts are not rerun",
+      "source": "tableA_operator_benchmark_5datasets.csv",
+      "source_sha256": "dfffef4a4fb0b0917ed754e9a94c684b3d26ec8aa2a9ff1dbea19174a76dac8c",
+      "row_definition": "Operator, perturbation target and seed; null measurements repeat across targets",
+      "gene_call_rate_threshold": 0.05
+    }
+  }
+}

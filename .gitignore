@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+.DS_Store
+mini_predictions.h5ad
+mini_counts.h5ad
+mini_certificate.json
+mini_certificate.md
+quadrature_and_timing.json

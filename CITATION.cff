@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use CellDatum, please cite this software."
+type: software
+title: "CellDatum enables calibrated count-level inference from frozen perturbation models"
+authors:
+  - family-names: Su
+    given-names: Yan
+    email: hi@yansu.me
+version: 0.2.0
+license: MIT
+repository-code: "https://github.com/logxio/celldatum"
+url: "https://github.com/logxio/celldatum"

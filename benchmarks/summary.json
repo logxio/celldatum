@@ -1,0 +1,150 @@
+{
+  "schema": "celldatum.benchmarks.v2",
+  "release": "S14",
+  "datasets": [
+    "Adamson",
+    "Jurkat",
+    "K562",
+    "Norman",
+    "RPE1"
+  ],
+  "scopes": 13,
+  "models": [
+    "Additive",
+    "AnchorBoost_Linear",
+    "AnchorBoost_TabPFN2",
+    "Best_Single_Anchor",
+    "CPA_style",
+    "GEARS",
+    "GEARS_coexpr",
+    "LPM_CrossContext",
+    "LPM_SE600M",
+    "LPM_SelfTrained",
+    "Mean",
+    "STATE",
+    "fMLP_SE600M",
+    "scGPT"
+  ],
+  "model_scopes": 134,
+  "metrics": [
+    "energy_distance",
+    "energy_hvg",
+    "wasserstein",
+    "mmd",
+    "mmd_rbf_v"
+  ],
+  "primary_metrics": [
+    "energy_distance",
+    "wasserstein"
+  ],
+  "sources": {
+    "tableB_all_sota_orthog_gain_5datasets.csv": {
+      "sha256": "c8d71933c8659c1dfe55f40fd00fdf8065acb39c198d19b84389a9369f7fc711",
+      "bytes": 699646
+    },
+    "tableC_pseudobulk_all5_scoreboard.csv": {
+      "sha256": "4f6e31f5013a5f9bd649ede3724054a38abca7e8fe46fb699836b1d042f29053",
+      "bytes": 80332
+    },
+    "tableD_2x2_and_component_ablations_5datasets.csv": {
+      "sha256": "eac58ab8c6c7af6f02bbc1811fd4ceb8c7a8da80d5a936b8a6d54312fee739b3",
+      "bytes": 2502750
+    }
+  },
+  "baselines": {
+    "naive+best_stochastic": {
+      "comparisons": 670,
+      "positive": 669,
+      "positive_ci": 659,
+      "primary_comparisons": 268,
+      "primary_positive": 268,
+      "primary_positive_ci": 262,
+      "target_wins": 68035,
+      "target_trials": 72165,
+      "target_ties": 0,
+      "target_losses": 4130,
+      "target_win_rate": 0.9427700408785422
+    },
+    "naive+nb": {
+      "comparisons": 670,
+      "positive": 669,
+      "positive_ci": 659,
+      "primary_comparisons": 268,
+      "primary_positive": 268,
+      "primary_positive_ci": 262,
+      "target_wins": 67859,
+      "target_trials": 72165,
+      "target_ties": 0,
+      "target_losses": 4306,
+      "target_win_rate": 0.9403311854777247
+    }
+  },
+  "nonpositive_cells": [
+    {
+      "dataset": "Norman",
+      "track": "official",
+      "model": "CPA_style",
+      "metric": "energy_hvg",
+      "baseline": "naive+best_stochastic",
+      "selected_decoder": "nb",
+      "upgrade": "inverse_control_calibrated+nb_dcdot_v2",
+      "targets": "64",
+      "unique_targets": "64",
+      "family_clusters": "4",
+      "ours": "1.8192523977594386",
+      "comparator": "1.7975745638728853",
+      "net_gain": "-0.02167783388655309",
+      "ci_low": "-0.11287959278228447",
+      "ci_high": "0.2799358998982573",
+      "ci_identifiable": "True",
+      "wins": "31",
+      "ties": "0",
+      "losses": "33",
+      "bootstrap_replicates": "2000",
+      "higher_is_better": "False"
+    },
+    {
+      "dataset": "Norman",
+      "track": "official",
+      "model": "CPA_style",
+      "metric": "energy_hvg",
+      "baseline": "naive+nb",
+      "selected_decoder": "nb",
+      "upgrade": "inverse_control_calibrated+nb_dcdot_v2",
+      "targets": "64",
+      "unique_targets": "64",
+      "family_clusters": "4",
+      "ours": "1.8192523977594386",
+      "comparator": "1.7975745638728853",
+      "net_gain": "-0.02167783388655309",
+      "ci_low": "-0.11287959278228447",
+      "ci_high": "0.2799358998982573",
+      "ci_identifiable": "True",
+      "wins": "31",
+      "ties": "0",
+      "losses": "33",
+      "bootstrap_replicates": "2000",
+      "higher_is_better": "False"
+    }
+  ],
+  "synergy": {
+    "metric": "energy_distance",
+    "reference": "naive+nb",
+    "n": 134,
+    "positive": 134,
+    "mean": 0.8951325010970785,
+    "definition": "coupled minus bridge-only minus decoder-only plus naive NB"
+  },
+  "zero_shot_mse_change_percent_vs_STATE": {
+    "Jurkat": -59.998727574135714,
+    "K562": -69.76388382269727,
+    "RPE1": -37.80852743747336
+  },
+  "norman_official": {
+    "pearson_delta": 0.9080265057440324,
+    "pearson_top20": 0.9632504718156143,
+    "mse": 0.0013604273758372693
+  },
+  "aggregation": "Metric-cell counts and per-target trials are separate. Target trials repeat across metrics and predictors.",
+  "operator_certificates": "certificates.json preserves the archived 6037-row operator assay; it is separate from S14 and the biological experiments."
+}

@@ -1,0 +1,10 @@
+{
+  "celldatum/_core/__init__.py": "a08f0e3d4db90b229931f110a5f9ebc917671fac40bcba1c6700477d6c1a79f5",
+  "celldatum/_core/anchor.py": "10d7eaa119f9fbc195c07f77d003eedc14e14ff60d35e841549a740979e747eb",
+  "celldatum/_core/api.py": "10fda7b8718de0b851ad4f667fac44d49d7bcf3b278aa6da6e9f1d8252ab3118",
+  "celldatum/_core/margins.py": "257c34617471717e50fc46077531fea7caeb521a5a9314bf5dc6bbfcc968312a",
+  "celldatum/_core/moments.py": "0cccd7508072b0f6adac7e756521d4fa3f4385af828b1863a9b4e8f880393a62",
+  "celldatum/_core/nb.py": "ced7a1236a7f51c92ab647b700bd7af8c37ddf44cd32736fe58d29b2c7485116",
+  "celldatum/_core/ranks.py": "0cc551bd12edc3fafc041ccc457d4f72a86d3b2e131ab75d444193d1c38529e0",
+  "celldatum/_core/rook.py": "6d49a51a750398c23371464c4a24c83e522a1e2109e915941bd183f97139b2cf"
+}
